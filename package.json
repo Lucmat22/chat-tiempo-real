@@ -1,0 +1,1 @@
+{"description":"Chat en tiempo real con WebSockets implementados a mano en Node.js puro","license":"MIT","main":"server.js","name":"chat-tiempo-real","scripts":{"demo":"node scripts/demo-dos-clientes.js","start":"node server.js","test":"node --test test/"},"version":"1.0.0"}
