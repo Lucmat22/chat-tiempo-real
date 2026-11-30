@@ -1,0 +1,16 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #0f1220; color: #eef0ff; }
+.layout { display: grid; grid-template-columns: 300px 1fr; gap: 16px; max-width: 1000px; margin: 0 auto; padding: 20px; min-height: 100vh; }
+.panel, .chat { background: #181c33; border: 1px solid #2a2f52; border-radius: 14px; padding: 18px; }
+.sub { color: #aab; }
+label { display: block; margin: 12px 0; }
+input { width: 100%; padding: 10px; border-radius: 8px; border: 1px solid #333a66; background: #0f1220; color: #fff; margin-top: 6px; }
+button { background: #6c5cff; color: #fff; border: 0; padding: 10px 16px; border-radius: 8px; cursor: pointer; }
+.status { margin: 14px 0; color: #9ef0c0; }
+.messages { height: calc(100vh - 140px); overflow-y: auto; display: flex; flex-direction: column; gap: 8px; padding-bottom: 12px; }
+.msg { background: #222747; padding: 9px 12px; border-radius: 10px; }
+.msg.system { background: transparent; color: #ffd479; font-style: italic; }
+.msg b { color: #9db4ff; }
+#send-form { display: flex; gap: 8px; }
+#send-form input { flex: 1; margin: 0; }
+@media (max-width: 700px) { .layout { grid-template-columns: 1fr; } .messages { height: 50vh; } }

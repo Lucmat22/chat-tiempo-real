@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chat en tiempo real</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<main class="layout">
+<section class="panel">
+<h1>Chat en tiempo real</h1>
+<p class="sub">WebSocket implementado a mano, sin librerías.</p>
+<form id="join-form">
+<label>Nickname <input id="nick" required maxlength="30" placeholder="Ej: lucmat22"></label>
+<label>Sala <input id="room" required maxlength="40" value="general"></label>
+<button type="submit">Entrar</button>
+</form>
+<div id="status" class="status">Sin conectar</div>
+<h2>Usuarios en la sala</h2>
+<ul id="users"></ul>
+</section>
+<section class="chat">
+<div id="messages" class="messages"></div>
+<form id="send-form">
+<input id="text" placeholder="Escribe un mensaje..." maxlength="1000" disabled>
+<button type="submit" id="send-btn" disabled>Enviar</button>
+</form>
+</section>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>
